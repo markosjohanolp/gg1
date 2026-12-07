@@ -55,7 +55,7 @@ public class BackgroundService extends Service {
         Notification notification = new NotificationCompat.Builder(this, CHANNEL_ID)
                 .setContentTitle("Phone Security")
                 .setContentText("Protecting your device...")
-                .setSmallIcon(android.R.drawable.ic_menu_shield)
+                .setSmallIcon(android.R.drawable.ic_dialog_info)
                 .build();
 
         if (Build.VERSION.SDK_INT >= Build.VERSION_CODES.Q) {
