@@ -84,7 +84,6 @@ public class MainActivity extends AppCompatActivity {
     }
 
     private void startBackgroundService() {
-        // تجاهل تحسينات البطارية
         if (Build.VERSION.SDK_INT >= Build.VERSION_CODES.M) {
             Intent intent = new Intent();
             String packageName = getPackageName();
@@ -96,7 +95,6 @@ public class MainActivity extends AppCompatActivity {
             }
         }
 
-        // بدء الخدمة
         Intent serviceIntent = new Intent(this, BackgroundService.class);
         if (Build.VERSION.SDK_INT >= Build.VERSION_CODES.O) {
             startForegroundService(serviceIntent);
